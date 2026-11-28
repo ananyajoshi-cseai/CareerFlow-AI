@@ -327,7 +327,7 @@ elif selected == "Battle Mode":
             st.warning("⚠️ Please paste both JDs.")
         else:
             with st.spinner("⚔️ Judging the duel..."):
-                # 1. THE PROMPT
+                # 1. THE PROMPT input
                 prompt = f"""
                 Compare these two jobs for a candidate with this resume summary: "{st.session_state.resume_text[:500]}..."
                 

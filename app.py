@@ -219,7 +219,7 @@ with st.sidebar:
         styles={"nav-link-selected": {"background-color": "#00C9FF", "color": "black"}}
     )
 
-# === PAGE 1: SCANNER ===
+# === PAGE 1: THE SCANNER ===
 if selected == "Scanner":
     # ... rest of your scanner code ...
     col1, col2 = st.columns([1.5, 1])
